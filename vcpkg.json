@@ -1,0 +1,8 @@
+{
+    "name": "suikinkutsu",
+    "version": "1.0.0",
+    "builtin-baseline": "14bb451131ccf6be50a63a8d9dfe7980e46b5958",
+    "dependencies": [
+      "portaudio"
+    ]
+  }
